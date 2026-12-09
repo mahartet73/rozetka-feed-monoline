@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-08 17:00">
+<yml_catalog date="2026-12-09 09:00">
   <shop>
     <name>★★★★★ УКРІЗОЛ оптово-роздрібна компанія</name>
     <company>★★★★★ УКРІЗОЛ оптово-роздрібна компанія</company>
     <url>https://ukrizol.xyz/</url>
     <currencies>
-      <currency id="USD" rate="49.62276" />
+      <currency id="USD" rate="49.52926" />
       <currency id="UAH" rate="1" />
       <currency id="BYN" rate="CB" />
       <currency id="KZT" rate="CB" />
-      <currency id="EUR" rate="53.61136" />
+      <currency id="EUR" rate="53.74127" />
     </currencies>
     <categories>
       <category id="122459407" parentId="122459358">Пленки упаковочные</category>
@@ -437,7 +437,7 @@
     <vendorCode>20108</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>199</quantity_in_stock>
+    <quantity_in_stock>198</quantity_in_stock>
     <param name="Довжина" unit="м">50</param>
     <param name="Ширина" unit="мм">50</param>
   </offer>
@@ -951,7 +951,7 @@
     <vendorCode>62713</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>85</quantity_in_stock>
+    <quantity_in_stock>73</quantity_in_stock>
     <param name="Тип використання">Для зовнішніх робіт</param>
     <param name="Призначення матеріалу">Для балконов|Для стен|Для кровли|Для фасадов</param>
     <param name="Форма матеріалу, що поставляється">Рулон</param>
@@ -2281,7 +2281,7 @@
     <vendorCode>62012</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>165</quantity_in_stock>
+    <quantity_in_stock>158</quantity_in_stock>
     <param name="Довжина" unit="м">20</param>
     <param name="Призначення матеріалу">Для фасадов|Для балконов|Для цоколей|Для резервуаров|Для дорог|Для подвалов|Для стен|Для полов|Для кровли</param>
     <param name="Тип використання">Універсальний</param>
@@ -4781,8 +4781,8 @@
   </offer>
   <offer id="1099079093" available="true">
     <url>https://ukrizol.xyz/ua/p1099079093-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1213</price>
-    <price_old>1444</price_old>
+    <price>1263</price>
+    <price_old>1504</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -4797,7 +4797,7 @@
     <vendorCode>9000212</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <param name="Вид основної сировини">Неорганічне</param>
     <param name="Водопоглинання" unit="%">1</param>
     <param name="Група матеріалу по горючості">Г3 (нормально горючі)</param>
@@ -4815,8 +4815,8 @@
   </offer>
   <offer id="1099138490" available="true">
     <url>https://ukrizol.xyz/ua/p1099138490-gazospinenij-polietilen-ukrizol.html</url>
-    <price>32</price>
-    <price_old>38</price_old>
+    <price>36</price>
+    <price_old>42</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -4849,8 +4849,8 @@
   </offer>
   <offer id="1099145250" available="true">
     <url>https://ukrizol.xyz/ua/p1099145250-gazospinenij-polietilen-ukrizol.html</url>
-    <price>44</price>
-    <price_old>52</price_old>
+    <price>46</price>
+    <price_old>55</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -4883,8 +4883,8 @@
   </offer>
   <offer id="1099153593" available="true">
     <url>https://ukrizol.xyz/ua/p1099153593-gazospinenij-polietilen-ukrizol.html</url>
-    <price>58</price>
-    <price_old>69</price_old>
+    <price>60</price>
+    <price_old>71</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -4917,8 +4917,8 @@
   </offer>
   <offer id="1099157621" available="true">
     <url>https://ukrizol.xyz/ua/p1099157621-gazospinenij-polietilen-ukrizol.html</url>
-    <price>103</price>
-    <price_old>122</price_old>
+    <price>108</price>
+    <price_old>129</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -4951,8 +4951,8 @@
   </offer>
   <offer id="1099159758" available="false">
     <url>https://ukrizol.xyz/ua/p1099159758-gazospinenij-polietilen-ukrizol.html</url>
-    <price>126</price>
-    <price_old>150</price_old>
+    <price>131</price>
+    <price_old>156</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -5188,7 +5188,7 @@
     <vendorCode>900034</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>4543</quantity_in_stock>
+    <quantity_in_stock>4493</quantity_in_stock>
     <param name="Вид основної сировини">Неорганічне</param>
     <param name="Водопоглинання" unit="%">1</param>
     <param name="Довжина" unit="м">50</param>
@@ -8139,7 +8139,7 @@
     <vendorCode>500092</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>260</quantity_in_stock>
+    <quantity_in_stock>258</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Еластичність матеріалу">Так</param>
     <param name="Область застосування">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
@@ -8457,7 +8457,7 @@
     <vendorCode>500133</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>69</quantity_in_stock>
+    <quantity_in_stock>67</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Еластичність матеріалу">Так</param>
     <param name="Область застосування">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
@@ -9826,7 +9826,7 @@
     <vendorCode>6005025</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>903</quantity_in_stock>
+    <quantity_in_stock>898</quantity_in_stock>
     <param name="Довжина" unit="м">25</param>
     <param name="Колір">Чорний</param>
     <param name="Ширина" unit="мм">50</param>
@@ -10020,7 +10020,7 @@
     <vendorCode>35015</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>916</quantity_in_stock>
+    <quantity_in_stock>914</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Екологічний матеріал">Так</param>
     <param name="Еластичність матеріалу">Так</param>
@@ -10942,7 +10942,7 @@
     <vendorCode>889015</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>692</quantity_in_stock>
+    <quantity_in_stock>696</quantity_in_stock>
     <param name="Сумісність з маркою">Audi|Mitsubishi|Kia|Volvo|Toyota|Chrysler|Citroen|Peugeot|Hyundai|Fiat|Ford|Honda|BMW|Nissan|Dodge|Mazda|Daewoo|Renault|Volkswagen</param>
     <param name="Сумісність з моделлю">Civic|Getz|Peugeot 206|Scorpio|6|Santa Fe|RAV4|Camry|Focus|XC90|Ceed|C2|Chrysler|Avensis|Lupo|C5|Q5|A6|Renault Megane|Fiesta|Caliber|Tiguan|Tucson|Q7|Yaris|Primera|Almera|Mondeo|Passat|A4|Nissan Maxima|Sebring|Dodge|Sonata|Jazz|Accord|C4|Fusion|Colt|Matiz|Lancer|206</param>
     <param name="Тип">Шумоізоляція</param>
@@ -14705,7 +14705,7 @@
     <vendorCode>2026-01С</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>41</quantity_in_stock>
     <param name="Вага" unit="oz">4</param>
     <param name="Вікова група">Дитяча</param>
     <param name="Матеріал">Штучна шкіра</param>
@@ -16406,7 +16406,7 @@
     <vendorCode>500095</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>217</quantity_in_stock>
+    <quantity_in_stock>215</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Еластичність матеріалу">Так</param>
     <param name="Колір">Чорний</param>
@@ -16490,7 +16490,7 @@
     <vendorCode>500195</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>79</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Форма поставки матеріалу">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -18868,7 +18868,7 @@
     <vendorCode>500102</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>900</quantity_in_stock>
+    <quantity_in_stock>898</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Еластичність матеріалу">Так</param>
     <param name="Область застосування">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
@@ -19015,7 +19015,7 @@
     <vendorCode>889027</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>629</quantity_in_stock>
+    <quantity_in_stock>615</quantity_in_stock>
     <param name="Довжина" unit="м">2</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
     <param name="Тип використання" unit="">Универсальный</param>
@@ -19962,7 +19962,7 @@
     <vendorCode>42/19П</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>322</quantity_in_stock>
+    <quantity_in_stock>312</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Довжина" unit="м">2</param>
     <param name="Екологічна безпека матеріалу">Безпечний</param>
@@ -19997,7 +19997,7 @@
     <vendorCode>54/19П</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>58</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Довжина" unit="м">2</param>
     <param name="Екологічна безпека матеріалу">Безпечний</param>
@@ -22166,7 +22166,7 @@
     <vendorCode>163102</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>48</quantity_in_stock>
+    <quantity_in_stock>47</quantity_in_stock>
     <param name="Діаметр" unit="см">28</param>
     <param name="Максимальне навантаження" unit="кг">160</param>
     <param name="Стан">Новий</param>
@@ -49156,7 +49156,7 @@
     <vendorCode>233453</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>654</quantity_in_stock>
+    <quantity_in_stock>650</quantity_in_stock>
     <param name="Колір">Чорний</param>
     <param name="Матеріал">Гумка</param>
     <param name="Ширина, мм" unit="">30</param>
@@ -52063,8 +52063,8 @@
   </offer>
   <offer id="1633838448" available="false">
     <url>https://ukrizol.xyz/ua/p1633838448-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1726</price>
-    <price_old>2055</price_old>
+    <price>1991</price>
+    <price_old>2370</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -59223,8 +59223,8 @@
   </offer>
   <offer id="1652016675" available="false">
     <url>https://ukrizol.xyz/ua/p1652016675-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1915</price>
-    <price_old>2280</price_old>
+    <price>2205</price>
+    <price_old>2625</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -65405,7 +65405,7 @@
     <vendorCode>Н15006005ФТ1</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <param name="Довжина" unit="см">150</param>
     <param name="Колір">Фіолетовий</param>
     <param name="Матеріал">Пінополіетилен</param>
@@ -67443,7 +67443,7 @@
     <vendorCode>EF-1812-3</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <param name="Довжина" unit="см">60</param>
     <param name="Колір">Жовтий</param>
     <param name="Конструкція">Стрічкова</param>
@@ -68372,8 +68372,8 @@
   </offer>
   <offer id="1804708214" available="false">
     <url>https://ukrizol.xyz/ua/p1804708214-gazospinenij-polietilen-ukrizol.html</url>
-    <price>2426</price>
-    <price_old>2888</price_old>
+    <price>2526</price>
+    <price_old>3008</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -71227,8 +71227,8 @@
   </offer>
   <offer id="1836036017" available="true">
     <url>https://ukrizol.xyz/ua/p1836036017-sportivnij-mat-bortsivskij.html</url>
-    <price>4942</price>
-    <price_old>5884</price_old>
+    <price>4998</price>
+    <price_old>5950</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>84132040</categoryId>
     <picture>https://images.prom.ua/4487267067_sportivnij-mat-bortsivskij.jpg</picture>
@@ -71268,8 +71268,8 @@
   </offer>
   <offer id="1836036019" available="true">
     <url>https://ukrizol.xyz/ua/p1836036019-sportivnij-mat-bortsivskij.html</url>
-    <price>5299</price>
-    <price_old>6309</price_old>
+    <price>5251</price>
+    <price_old>6251</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>84132040</categoryId>
     <picture>https://images.prom.ua/4487267067_sportivnij-mat-bortsivskij.jpg</picture>
@@ -72135,7 +72135,7 @@
     <vendorCode>889008</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>98</quantity_in_stock>
     <param name="Вид основної сировини">Неорганічне</param>
     <param name="Водопоглинання" unit="%">1</param>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
@@ -74509,8 +74509,8 @@
   </offer>
   <offer id="1935196592" available="true">
     <url>https://ukrizol.xyz/ua/p1935196592-sportivnij-mat-bortsivskij.html</url>
-    <price>4942</price>
-    <price_old>5884</price_old>
+    <price>4998</price>
+    <price_old>5950</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>84132040</categoryId>
     <picture>https://images.prom.ua/4487410359_sportivnij-mat-bortsivskij.jpg</picture>
@@ -74529,8 +74529,8 @@
   </offer>
   <offer id="1935196593" available="true">
     <url>https://ukrizol.xyz/ua/p1935196593-sportivnij-mat-bortsivskij.html</url>
-    <price>5299</price>
-    <price_old>6309</price_old>
+    <price>5251</price>
+    <price_old>6251</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>84132040</categoryId>
     <picture>https://images.prom.ua/4487410359_sportivnij-mat-bortsivskij.jpg</picture>
@@ -74663,7 +74663,7 @@
     <vendorCode>889119</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1316</quantity_in_stock>
+    <quantity_in_stock>1311</quantity_in_stock>
     <param name="Вид основної сировини">Неорганічне</param>
     <param name="Водопоглинання" unit="%">1</param>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
@@ -86020,7 +86020,7 @@
     <vendorCode>889451</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <param name="Вікова група">Доросла</param>
     <param name="Матеріал">Штучна шкіра</param>
     <param name="Розмір">XS</param>
@@ -104559,8 +104559,8 @@
   </offer>
   <offer id="2292878897" available="true">
     <url>https://ukrizol.xyz/ua/p2292878897-gazospinenij-polietilen-ukrizol.html</url>
-    <price>26</price>
-    <price_old>31</price_old>
+    <price>27</price>
+    <price_old>32</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445795_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104590,8 +104590,8 @@
   </offer>
   <offer id="2292878898" available="false">
     <url>https://ukrizol.xyz/ua/p2292878898-gazospinenij-polietilen-ukrizol.html</url>
-    <price>939</price>
-    <price_old>1118</price_old>
+    <price>1102</price>
+    <price_old>1312</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445797_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104663,8 +104663,8 @@
   </offer>
   <offer id="2292878905" available="true">
     <url>https://ukrizol.xyz/ua/p2292878905-gazospinenij-polietilen-ukrizol.html</url>
-    <price>93</price>
-    <price_old>111</price_old>
+    <price>97</price>
+    <price_old>115</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445805_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104694,8 +104694,8 @@
   </offer>
   <offer id="2292878911" available="true">
     <url>https://ukrizol.xyz/ua/p2292878911-gazospinenij-polietilen-ukrizol.html</url>
-    <price>34</price>
-    <price_old>40</price_old>
+    <price>36</price>
+    <price_old>42</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445807_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104737,7 +104737,7 @@
     <vendorCode>8890279</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>819</quantity_in_stock>
+    <quantity_in_stock>789</quantity_in_stock>
     <param name="Довжина" unit="м">2</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
     <param name="Тип використання" unit="">Универсальный</param>
@@ -104788,8 +104788,8 @@
   </offer>
   <offer id="2292878918" available="true">
     <url>https://ukrizol.xyz/ua/p2292878918-gazospinenij-polietilen-ukrizol.html</url>
-    <price>41</price>
-    <price_old>49</price_old>
+    <price>44</price>
+    <price_old>52</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146340348_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104831,7 +104831,7 @@
     <vendorCode>321409</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1507</quantity_in_stock>
+    <quantity_in_stock>1487</quantity_in_stock>
     <param name="Довжина" unit="м">2</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
     <param name="Тип використання" unit="">Универсальный</param>
@@ -104840,8 +104840,8 @@
   </offer>
   <offer id="2292878922" available="false">
     <url>https://ukrizol.xyz/ua/p2292878922-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1877</price>
-    <price_old>2235</price_old>
+    <price>2205</price>
+    <price_old>2625</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445815_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104892,8 +104892,8 @@
   </offer>
   <offer id="2292878925" available="true">
     <url>https://ukrizol.xyz/ua/p2292878925-gazospinenij-polietilen-ukrizol.html</url>
-    <price>75</price>
-    <price_old>89</price_old>
+    <price>80</price>
+    <price_old>95</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/6146445902_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -104985,8 +104985,8 @@
   </offer>
   <offer id="2292946157" available="true">
     <url>https://ukrizol.xyz/ua/p2292946157-gazospinenij-polietilen-ukrizol.html</url>
-    <price>696</price>
-    <price_old>829</price_old>
+    <price>743</price>
+    <price_old>885</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146392555_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -105016,8 +105016,8 @@
   </offer>
   <offer id="2292946158" available="false">
     <url>https://ukrizol.xyz/ua/p2292946158-gazospinenij-polietilen-ukrizol.html</url>
-    <price>478</price>
-    <price_old>569</price_old>
+    <price>510</price>
+    <price_old>608</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146390507_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -105047,8 +105047,8 @@
   </offer>
   <offer id="2292946159" available="true">
     <url>https://ukrizol.xyz/ua/p2292946159-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1838</price>
-    <price_old>2188</price_old>
+    <price>1964</price>
+    <price_old>2338</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146388843_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -105078,8 +105078,8 @@
   </offer>
   <offer id="2292946160" available="false">
     <url>https://ukrizol.xyz/ua/p2292946160-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1622</price>
-    <price_old>1931</price_old>
+    <price>1734</price>
+    <price_old>2064</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146387446_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -105109,8 +105109,8 @@
   </offer>
   <offer id="2292946161" available="true">
     <url>https://ukrizol.xyz/ua/p2292946161-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1385</price>
-    <price_old>1649</price_old>
+    <price>1480</price>
+    <price_old>1762</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146386696_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -105140,8 +105140,8 @@
   </offer>
   <offer id="2292946162" available="true">
     <url>https://ukrizol.xyz/ua/p2292946162-gazospinenij-polietilen-ukrizol.html</url>
-    <price>1148</price>
-    <price_old>1366</price_old>
+    <price>1227</price>
+    <price_old>1461</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>94677747</categoryId>
     <picture>https://images.prom.ua/6146365939_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -108349,7 +108349,7 @@
     <vendorCode>Н15006005СТ1</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <param name="Довжина" unit="см">150</param>
     <param name="Колір">Синій</param>
     <param name="Матеріал">Пінополіетилен</param>
@@ -108814,7 +108814,7 @@
     <vendorCode>889565У</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>247</quantity_in_stock>
+    <quantity_in_stock>246</quantity_in_stock>
     <param name="Вид основної сировини">Неорганічне</param>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Екологічна безпека матеріалу">Безпечний</param>
@@ -111734,7 +111734,7 @@
     <vendorCode>2030-N2Ч</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Вид шолома">Карате</param>
     <param name="Вікова група">Доросла</param>
     <param name="Колір">Чорний</param>
@@ -113420,8 +113420,8 @@
   </offer>
   <offer id="2619045180" available="false">
     <url>https://ukrizol.xyz/ua/p2619045180-gazospinenij-polietilen-ukrizol.html</url>
-    <price>4498</price>
-    <price_old>5355</price_old>
+    <price>5179</price>
+    <price_old>6165</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>83643688</categoryId>
     <picture>https://images.prom.ua/2749211626_gazospinenij-polietilen-ukrizol.jpg</picture>
@@ -114367,7 +114367,7 @@
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Сумісність з маркою">Toyota|Nissan|Audi|Chrysler|Peugeot|Renault|Kia|Ford|Hyundai|Mazda|Daewoo|Volkswagen|Mitsubishi|BMW|Citroen|Fiat|Dodge|Volvo|Honda</param>
+    <param name="Сумісність з маркою">Citroen|Daewoo|Volvo|Volkswagen|Toyota|Dodge|Fiat|Ford|Renault|Peugeot|Nissan|Mitsubishi|Honda|Hyundai|Mazda|Kia|Audi|BMW|Chrysler</param>
     <param name="Сумісність з моделлю">Q7|Primera|Dodge|Camry|Passat|Focus|XC90|Tiguan|Sonata|Sebring|Matiz|Lupo|Avensis|Civic|C2|C4|Yaris|Caliber|Q5|Ceed|Renault Megane|Accord|6|Scorpio|Santa Fe|A6|206|Getz|C5|Fusion|Chrysler|RAV4|Tucson|Colt|Nissan Maxima|Almera|Lancer|Jazz|Mondeo|Fiesta|A4|Peugeot 206</param>
     <param name="Диаметр, мм" unit="">20</param>
     <param name="Материал держателя" unit="">Оцинкованная сталь</param>
@@ -118770,7 +118770,7 @@
     <vendorCode>889733</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Довжина" unit="м">5</param>
     <param name="Колір">Коричневий</param>
     <param name="Максимальна робоча температура" unit="град.">100</param>
@@ -120279,7 +120279,7 @@
     <vendorCode>889759</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>499</quantity_in_stock>
+    <quantity_in_stock>489</quantity_in_stock>
     <param name="Довжина" unit="м">25</param>
     <param name="Максимальна робоча температура" unit="град.">70</param>
     <param name="Мінімальна робоча температура" unit="град.">-20</param>
@@ -122021,7 +122021,7 @@
     <param name="Товщина (мм)" unit="мм">1.5</param>
     <param name="Ширина, мм" unit="">41</param>
   </offer>
-  <offer id="3038295910" available="true">
+  <offer id="3038295910" available="false">
     <url>https://ukrizol.xyz/ua/p3038295910-velochohol-kisheneyu-dlya.html</url>
     <price>1155</price>
     <price_old>1375</price_old>
@@ -122040,7 +122040,7 @@
     <vendorCode>1502629</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Сумісність з колесами" unit="дюйм">29</param>
     <param name="Ручки для перенесення чохла">Так</param>
     <param name="Водонепроникний чохол">Так</param>
@@ -139653,7 +139653,7 @@
     <vendorCode>889845</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>382</quantity_in_stock>
+    <quantity_in_stock>367</quantity_in_stock>
     <param name="Довжина листа" unit="см">50</param>
     <param name="Застосування матеріалу">Дах|Дверні панелі|Двері|Капот|Колісні арки|Кришка багажника|Пол багажника|Підлогу автомобіля|Стеля автомобіля|Стінки багажника</param>
     <param name="Необхідність нагріву">Ні</param>

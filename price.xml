@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-12 17:00">
+<yml_catalog date="2026-12-13 09:00">
   <shop>
     <name>★★★★★ УКРІЗОЛ оптово-роздрібна компанія</name>
     <company>★★★★★ УКРІЗОЛ оптово-роздрібна компанія</company>
@@ -2345,7 +2345,7 @@
     <vendorCode>63325</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>75</quantity_in_stock>
+    <quantity_in_stock>74</quantity_in_stock>
     <param name="Водотривкість, не менше" unit="мм вод. ст.">2000</param>
     <param name="Довжина" unit="м">12</param>
     <param name="Щільність" unit="г/м2">55</param>
@@ -2502,7 +2502,7 @@
     <vendorCode>63324</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <param name="Водотривкість, не менше" unit="мм вод. ст.">2000</param>
     <param name="Довжина" unit="м">12</param>
     <param name="Щільність" unit="г/м2">55</param>
@@ -2999,7 +2999,7 @@
     <vendorCode>64025</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>77</quantity_in_stock>
     <param name="Тип використання">Універсальний</param>
     <param name="Призначення матеріалу">Для кровли|Для полов|Для подвалов|Для фасадов|Для цоколей|Для резервуаров|Для балконов|Для стен</param>
     <param name="Тип поверхні">Бетон|Пластик|Метал|Кераміка|Камінь|Деревина</param>
@@ -9521,7 +9521,7 @@
     <param name="Внутрішній діаметр трубки ізоляції" unit="мм">6</param>
     <param name="Зовнішній діаметр ізоляції" unit="мм">24</param>
   </offer>
-  <offer id="1210388126" available="true">
+  <offer id="1210388126" available="false">
     <url>https://ukrizol.xyz/ua/p1210388126-kauchukova-izolyatsiya-dlya.html</url>
     <price>17</price>
     <price_old>20</price_old>
@@ -9542,7 +9542,7 @@
     <vendorCode>08/9О</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Довжина" unit="м">2</param>
     <param name="Екологічна безпека матеріалу">Безпечний</param>
@@ -9577,7 +9577,7 @@
     <vendorCode>15/9О</vendorCode>
     <country_of_origin>Туреччина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>23</quantity_in_stock>
     <param name="Група матеріалу по горючості">Г1 (слабо горючі)</param>
     <param name="Довжина" unit="м">2</param>
     <param name="Екологічна безпека матеріалу">Безпечний</param>
@@ -121321,7 +121321,7 @@
     <vendorCode>56432</vendorCode>
     <country_of_origin>Україна</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>74</quantity_in_stock>
+    <quantity_in_stock>66</quantity_in_stock>
     <param name="Довжина листа" unit="см">50</param>
     <param name="Площа аркуша" unit="кв.м">0.185</param>
     <param name="Сумісність з моделлю">500x</param>
@@ -141963,6 +141963,21 @@
     <param name="Ширина" unit="мм">1000</param>
     <param name="Довжина" unit="м">10</param>
   </offer>
+  <offer id="3313277194" available="false">
+    <url>https://ukrizol.xyz/ua/p3313277194-ortopedichnij-masazhnij-kilimok.html</url>
+    <price>335</price>
+    <price_old>399</price_old>
+    <currencyId>UAH</currencyId>
+    <categoryId>146756343</categoryId>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Ортопедичний масажний килимок для стоп EasyFit Acupoint з шипами зелений</name>
+    <vendor>EasyFit</vendor>
+    <vendorCode>00003288</vendorCode>
+    <sales_notes>предоплата</sales_notes>
+    <quantity_in_stock />
+    <param name="Колір">Зелений</param>
+  </offer>
   <offer id="3313277195" available="false">
     <url>https://ukrizol.xyz/ua/p3313277195-myach-masazhnij-easyfit.html</url>
     <price>240</price>
@@ -141976,6 +141991,22 @@
     <vendorCode>00003291</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
+    <param name="Колір">Синій</param>
+  </offer>
+  <offer id="3313277196" available="false">
+    <url>https://ukrizol.xyz/ua/p3313277196-myach-masazhnij-easyfit.html</url>
+    <price>240</price>
+    <price_old>286</price_old>
+    <currencyId>UAH</currencyId>
+    <categoryId>146756393</categoryId>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>М'яч масажний EasyFit каучук 6.5 см чорний</name>
+    <vendor>EasyFit</vendor>
+    <vendorCode>00003290</vendorCode>
+    <sales_notes>предоплата</sales_notes>
+    <quantity_in_stock />
+    <param name="Колір">Чорний</param>
   </offer>
   <offer id="3313277197" available="false">
     <url>https://ukrizol.xyz/ua/p3313277197-myach-masazhnij-easyfit.html</url>
